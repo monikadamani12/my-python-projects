@@ -1,0 +1,41 @@
+<!-- A checkbox is an HTML input element that lets the user select one or more options.
+
+Unlike radio buttons, you can check multiple checkboxes at the same time. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/action">
+    <input type="checkbox", name="age" id="age" > <!-- without checked their will be choice-->
+     <!-- <input type="checkbox", name="age" id="age" checked>       <!-- checked= by default it will be choosed-->
+    <label for="age">im 18+</label>
+    <button>submit</button>
+    </form>
+</body>
+</html>
+
+<!-- Single Checkbox -->
+ <label>
+    <input type="checkbox">
+    I agree to the terms and conditions
+</label>
+
+<!-- Multiple Checkboxes -->
+ <p>select your favourite fruit</p>
+ <input type="checkbox">apple<br>
+ <input type="checkbox">banana<br>
+ <input type="checkbox">mango<br>
+
+ <!-- Checkbox with name and value -->
+  <form>
+    <label for="subject">select your favourite subject</label>
+
+    <input type="checkbox" name="subject" value="biology">bio<br>
+    <input type="checkbox" name="subject" value="chemistry">chem<br>
+    <input type="checkbox" name="subject" value="physics">phy<br>
+    <input type="checkbox" name="subject" value="english"><br>
+  </form>

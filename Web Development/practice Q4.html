@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form action="/server">
+    <div>
+        <input type="text" placeholder=" First Name">
+        <input type="text" placeholder=" Last Name">
+    </div>
+    <div>
+        <label for="gender"> please select gender</label>
+        <select name="gender" id="gender">
+            <option value="m">male</option>
+            <option value="f">female</option>
+
+        </select>
+    </div>
+    <div>
+        do you agree of all terms of services
+        <input type="checkbox" id="tof_agree" name="tof_agree">
+        <label for="tof_agree"> yes, I agree</label>
+        <br>
+        <button>register</button>
+    </div>
+    </form>
+</body>
+</html>

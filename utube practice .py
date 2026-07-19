@@ -1,0 +1,11 @@
+# a=[5,10,15,20,25]
+# k=1
+# i=a[1]+1
+# j=a[2]+1
+# m=a[k+1]
+# print(i,j,m)
+# str1="my"
+# str2="work"
+# print(str1+str2.upper())
+# a="monika"
+# print(a[::-1])
